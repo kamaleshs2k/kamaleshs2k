@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=ECE+Student+%7C+VLSI+%26+FPGA+Designer;Building+Hardware+That+Thinks+Fast;Network-on-Chip+%7C+CNN+Accelerator+%7C+ADAS;Top+25+Finalist+%40+SAKEC+Chipmonk+Hackathon)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=ECE+Student+%7C+VLSI+%26+FPGA+Designer;Building+Hardware+That+Thinks+Fast;Network-on-Chip+%7C+CNN+Accelerator+%7C+ADAS)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=kamaleshs2k&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/kamaleshs2k)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sk--kamalesh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sk-kamalesh)
